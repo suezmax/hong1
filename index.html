@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>해사법규 기말고사 · 2022-2 기출 60문항</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#192f39;font:16px/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}main,.wrap{max-width:860px;margin:auto;padding:0 20px}header{background:#123343;color:white;padding:32px 0 28px}header small{color:#a6ddd2;font-weight:650}h1{margin:5px 0;font-size:clamp(26px,5vw,36px);letter-spacing:-.04em}header p{color:#dde9ed;margin:0;font-size:15px}button,select,input,summary{font:inherit;color:inherit}button,select,input{background:white;border:1px solid #c6d3d6;border-radius:9px;padding:8px 12px}button,select,summary{cursor:pointer}button:hover,summary:hover{background:#edf6f6}button:focus-visible,summary:focus-visible{outline:3px solid #198877}.active{background:#145c59!important;color:white;border-color:#145c59}.filters,.tools,nav,.meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.filters{margin:20px 0 12px}.filters button{font-weight:650;font-size:14px;flex:1;white-space:nowrap}.tools{font-size:14px}input{flex:1;min-width:130px}.bar{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:#47616b;margin:16px 1px}.guide{font-size:14px;margin:12px 0;color:#445f68}.guide p{margin:8px 0}article{background:white;margin:14px 0;border:1px solid #dbe3e5;border-radius:15px;padding:24px}.meta{font-size:14px;color:#506772}.meta b{font-size:19px;color:#153b4b;margin-right:4px}.pill{border-radius:6px;padding:2px 9px;font-size:13px;font-weight:650}.in,.right{color:#076455;background:#e4f5ee}.out{background:#edf0f3;color:#435567}.hold{background:#fff1d6;color:#825108}.result{margin-left:auto;font-weight:bold}h2{font-size:19px;line-height:1.55;letter-spacing:-.02em;margin:12px 0 15px}blockquote{white-space:pre-wrap;background:#f4f7f8;border-left:3px solid #809ea9;margin:0 0 15px;padding:12px 16px}.choices{display:grid;gap:7px}.option{display:flex;gap:10px;text-align:left;line-height:1.6;padding:9px 12px;word-break:keep-all;overflow-wrap:anywhere;border-color:#dce4e5}.option span:first-child{font-weight:600}div.option{padding:4px 8px}.right,.right:hover{background:#e4f5ee;border-color:#409783}.wrong,.wrong:hover{background:#fff0ea;border-color:#b9674b;color:#913d25}.picked{box-shadow:inset 4px 0 currentColor}article details{border-top:1px solid #e0e7e9;margin-top:18px;padding-top:12px}summary{color:#165c62;font-weight:650;font-size:14px}.exp{padding:14px 16px;background:#f3f7f8;border-radius:9px;margin-top:10px}.exp p{margin:4px 0 8px}.exp small{color:#49646e}nav{justify-content:center;margin:16px auto}nav button{min-width:38px;font-size:14px}main{padding-bottom:40px}[hidden]{display:none!important}
+@media(max-width:580px){main,.wrap{padding-inline:13px}article{padding:16px}.filters{display:grid;grid-template-columns:1fr 1fr}.tools button{flex:1;white-space:nowrap}.tools input{flex-basis:55%}.bar{flex-wrap:wrap}h2{font-size:18px}.option{font-size:15px}header{padding:22px 0}}
+</style></head><body>
+<header><div class="wrap"><small>홍성화 · 2022학년도 제2학기</small><h1>해사법규 기말고사</h1><p>객관식 60문항 · 선원법과 선박직원법 교재 기준</p></div></header>
+<main>
+<details class="guide"><summary>시험범위와 채점 기준</summary>
+<p>『초급해기사를 위한 해사법규』 제3장 선원법(41~83쪽)과 제4장 선박직원법(85~113쪽)의 인쇄 쪽수를 표기했습니다. 선원법 TXT의 인식 오류는 같은 교재 스캔본으로 대조했습니다. 25번은 강의에서 설명한 예외를, 49번은 별도의 풀이 기준을 반영했습니다.</p>
+<p>보기를 판별할 핵심 근거가 있으면 ‘시험범위’, 묻는 기준이 빠졌으면 ‘시험범위 아님’, 관련 설명이 있어도 교재만으로 단일 정답을 확정하기 어려우면 ‘정답 유보’로 표시했습니다. 범위 밖 문항의 쪽수는 가까운 주제를 다룬 부분입니다.</p>
+<p>시험범위 41문항은 보기를 누르면 채점됩니다. 정답 유보인 25번과 49번도 보기를 선택해 정답을 확인할 수 있으며, 점수 집계에서는 제외합니다. 다른 보기를 눌러 답을 바꿀 수 있습니다. 집계에는 마지막 선택을 반영합니다.</p></details>
+<div class="filters" aria-label="범위 선택"><button data-filter="all">전체 60</button><button data-filter="in">시험범위 41</button><button data-filter="out">시험범위 아님 17</button><button data-filter="hold">정답 유보 2</button></div>
+<div class="tools"><select id="law" aria-label="파트 선택"><option value="">두 파트 전체</option><option>선원법</option><option>선박직원법</option></select><input id="search" type="search" placeholder="문제 번호 또는 검색어" aria-label="문제 검색"><button id="reveal">현재 페이지 해설 열기</button><button id="reset">풀이 초기화</button></div>
+<div class="bar"><span id="count"></span><span id="score" aria-live="polite"></span></div>
+<nav aria-label="상단 페이지"></nav>
+<article data-n="1" data-law="선박직원법" data-status="out" data-a="0">
+ <div class="meta"><b>01</b> 선박직원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>해기품질평가는 몇 년마다 실시해야 하는가?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>3년</span></div><div class="option" data-i="2"><span>②</span><span>4년</span></div><div class="option" data-i="3"><span>③</span><span>5년</span></div><div class="option" data-i="4"><span>④</span><span>6년</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>해기품질평가의 실시 주기는 두 교재에 제시되지 않는다.</p><small>두 교재에 해당 기준 없음</small></div></details></article>
+<article data-n="2" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>02</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>국내항과 외국항을 운항하는 여객선의 선내비상훈련 실시주기는?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>매월 1회 실시</span></button><button class="option" data-i="2"><span>②</span><span>5일마다 실시</span></button><button class="option" data-i="3"><span>③</span><span>7일마다 실시</span></button><button class="option" data-i="4"><span>④</span><span>10일마다 실시</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>여객선은 원칙적으로 10일마다 훈련한다. 국내항과 외국항을 운항하는 여객선은 7일마다 실시한다.</p><small>선원법 49쪽</small></div></details></article>
+<article data-n="3" data-law="선박직원법" data-status="in" data-a="4">
+ <div class="meta"><b>03</b> 선박직원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>해기사시험 중 임시시험의 실기권자는 누구인가?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>해양수산부장관</span></button><button class="option" data-i="2"><span>②</span><span>해양경찰청장</span></button><button class="option" data-i="3"><span>③</span><span>지방해양수산청장</span></button><button class="option" data-i="4"><span>④</span><span>한국해양수산연수원장</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>임시시험은 한국해양수산연수원장이 필요하다고 인정할 때 수시로 시행한다. 족보의 ‘실기권자’는 문맥상 ‘시행권자’로 읽었다.</p><small>선박직원법 104쪽</small></div></details></article>
+<article data-n="4" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>04</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원법의 목적으로 옳지 못한 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선원의 직무와 복무에 관한 사항을 정한다.</span></button><button class="option" data-i="2"><span>②</span><span>선원의 기본적 생활을 보장·향상시킨다.</span></button><button class="option" data-i="3"><span>③</span><span>선원으로서 선박에 승무할 사람의 자격을 정한다.</span></button><button class="option" data-i="4"><span>④</span><span>선원의 자질향상을 도모한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>선원법은 선내질서 유지, 기본적 생활의 보장·향상과 자질 향상을 목적으로 한다. 선박직원으로 승무할 사람의 자격을 정하는 것은 선박직원법의 목적이다.</p><small>선원법 41쪽 · 선박직원법 85쪽</small></div></details></article>
+<article data-n="5" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>05</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원법의 적용범위에 대한 설명으로 옳지 못한 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>대한민국 국적을 취득할 조건으로 용선한 외국선박에 승무하는 선원에게는 적용하지 않는다.</span></button><button class="option" data-i="2"><span>②</span><span>국내항 사이만을 항행하는 외국선박에 승무하는 선원에 대하여 적용한다.</span></button><button class="option" data-i="3"><span>③</span><span>선박법에 의한 대한민국선박에 승무하는 선원에 대하여 적용한다.</span></button><button class="option" data-i="4"><span>④</span><span>선원이 될 목적으로 실습을 위하여 승선하는 자에 대하여도 선원법 중 선원에 관한 규정을 적용한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>대한민국 국적 취득을 조건으로 용선한 외국선박도 적용 대상이다. ④의 실습선원에게는 교재가 열거한 규정만 적용된다.</p><small>선원법 42쪽</small></div></details></article>
+<article data-n="6" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>06</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>어선소유자가 어선원에게 매월 일정한 금액을 임금으로 지급하는 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>통상임금</span></button><button class="option" data-i="2"><span>②</span><span>승선평균임금</span></button><button class="option" data-i="3"><span>③</span><span>월고정급</span></button><button class="option" data-i="4"><span>④</span><span>비율급</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>어선소유자가 어선원에게 매월 일정액을 지급하는 임금은 월고정급이다.</p><small>선원법 62쪽</small></div></details></article>
+<article data-n="7" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>07</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원신분증명서의 유효기간은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>교부일로부터 3년</span></button><button class="option" data-i="2"><span>②</span><span>교부일로부터 5년</span></button><button class="option" data-i="3"><span>③</span><span>교부일로부터 7년</span></button><button class="option" data-i="4"><span>④</span><span>교부일로부터 10년</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>선원신분증명서의 유효기간은 발급일부터 10년이다. 선원수첩과 구별한다.</p><small>선원법 60쪽</small></div></details></article>
+<article data-n="8" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>08</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선장이 선박 안에 비치해야 할 서류에 해당하지 않는 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선박국적증서</span></button><button class="option" data-i="2"><span>②</span><span>선박검사증서</span></button><button class="option" data-i="3"><span>③</span><span>승객에 관한 서류</span></button><button class="option" data-i="4"><span>④</span><span>화물에 관한 서류</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>교재의 선내 비치 목록에는 선박국적증서·선박검사증서·화물 서류가 들어간다. 승객에 관한 서류는 목록에 없다.</p><small>선원법 51쪽</small></div></details></article>
+<article data-n="9" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>09</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박위험시 조치의무의 내용으로 옳지 못한 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선장은 선박에 급박한 위험이 있는 경우에는 선박, 인명 및 화물 순으로 구조하는데 필요한 조치를 다해야 한다.</span></button><button class="option" data-i="2"><span>②</span><span>선박이 서로 충돌하였을 때에는 각 선박의 선장은 서로 선박의 명칭, 소유자, 선적항, 출항항 및 도착항을 상대방에게 통보해야 한다.</span></button><button class="option" data-i="3"><span>③</span><span>선박이 서로 충돌하여 자기가 지휘하는 선박에 급박한 위험이 있는 경우에는 선장은 선박의 명칭, 소유자, 선적항, 출항항 및 도착항을 상대방에게 통보할 필요가 없다.</span></button><button class="option" data-i="4"><span>④</span><span>선장은 다른 선박의 조난을 안 경우에는 인명을 구조하는데 필요한 조치를 다해야 한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>급박한 위험에서는 인명 구조가 우선이다. ①은 선박을 인명보다 먼저 두었다.</p><small>선원법 47–48쪽</small></div></details></article>
+<article data-n="10" data-law="선원법" data-status="in" data-a="2">
+ <div class="meta"><b>10</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원근로계약의 신고에 대한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>신고의무자는 선원과 선원근로계약을 체결한 선박소유자이다.</span></button><button class="option" data-i="2"><span>②</span><span>신고시기는 선원근로계약을 체결한 후 7일 이내이다.</span></button><button class="option" data-i="3"><span>③</span><span>동일한 내용의 선원근로계약이 여러 번 반복하여 체결되는 경우에 미리 선원근로계약의 내용에 대하여 신고한 때에는 계약체결을 증명하는 서류를 제출함으로써 신고에 갈음할 수 있다.</span></button><button class="option" data-i="4"><span>④</span><span>선박소유자가 취업규칙을 작성하여 신고한 경우에는 그 취업규칙에 따라 작성한 선원근로계약은 신고한 것으로 본다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ②</strong><p>신고 시점은 선원이 승선하기 전 또는 승선을 위해 출국하기 전이다. ②의 ‘체결 후 7일’이 틀렸다. ③·④의 신고 특례는 교재에 설명이 없다.</p><small>선원법 58–59쪽</small></div></details></article>
+<article data-n="11" data-law="선원법" data-status="in" data-a="2">
+ <div class="meta"><b>11</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>다음 중 선원법상 해원은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선장, 선원 및 예비원</span></button><button class="option" data-i="2"><span>②</span><span>선박 안에서 근무하는 선장이 아닌 선원</span></button><button class="option" data-i="3"><span>③</span><span>직원이 아닌 선원</span></button><button class="option" data-i="4"><span>④</span><span>항해사, 기관장, 기관사, 통신장</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ②</strong><p>해원은 선박에서 근무하는 선장 이외의 선원이다. 직원과 부원을 모두 포함한다.</p><small>선원법 44쪽</small></div></details></article>
+<article data-n="12" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>12</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선내비상훈련시 비상신호방법은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>기적 또는 싸이렌에 의한 연속 3회의 단음과 계속 1회의 장음</span></button><button class="option" data-i="2"><span>②</span><span>기적 또는 싸이렌에 의한 연속 5회의 단음과 계속 1회의 장음</span></button><button class="option" data-i="3"><span>③</span><span>기적 또는 싸이렌에 의한 연속 7회의 단음과 계속 1회의 장음</span></button><button class="option" data-i="4"><span>④</span><span>기적 또는 싸이렌에 의한 연속 7회의 단음과 계속 2회의 장음</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>기적 또는 사이렌으로 짧게 7회 울린 다음 길게 1회 울린다.</p><small>선원법 49쪽</small></div></details></article>
+<article data-n="13" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>13</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>상륙금지를 받은 해원의 최대 상륙금지기간은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>정박 중에 3일 이내</span></button><button class="option" data-i="2"><span>②</span><span>정박 중에 5일 이내</span></button><button class="option" data-i="3"><span>③</span><span>정박 중에 7일 이내</span></button><button class="option" data-i="4"><span>④</span><span>정박 중에 10일 이내</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>상륙금지는 정박 중 10일 이내로 제한한다.</p><small>선원법 51쪽</small></div></details></article>
+<article data-n="14" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>14</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선내순시에 대한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>동일목적지를 1일 2회 이상 운항하는 선박의 경우는 운항 2회당 1회순시를 원칙으로 한다.</span></button><button class="option" data-i="2"><span>②</span><span>선내순시를 하여 선박안전에 관하여 필요한 사항을 검사, 정비하여 그 사실을 항해일지에 기록하여야 한다.</span></button><button class="option" data-i="3"><span>③</span><span>선내순시는 1일 1회를 원칙으로 한다.</span></button><button class="option" data-i="4"><span>④</span><span>선내순시는 선장 또는 선장이 지정하는 사람이 행한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>원칙은 하루 1회다. 같은 목적지를 하루 2회 이상 운항하면 운항할 때마다 순시하고 기록한다.</p><small>선원법 49쪽</small></div></details></article>
+<article data-n="15" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>15</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선장이 지체 없이 그 사실을 해양수산관청에 보고해야 하는 사안에 해당하지 않는 것은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>선박의 멸실, 화재 등 해양사고가 발생한 경우</span></div><div class="option" data-i="2"><span>②</span><span>선박의 구조에 종사한 경우</span></div><div class="option" data-i="3"><span>③</span><span>무선통신에 의하여 항해 중 다른 선박의 조난을 안 경우</span></div><div class="option" data-i="4"><span>④</span><span>선박 안에 있는 사람이 행방불명이 된 경우</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>출항 전 검사 결과의 보고와 조난 구조의무는 나오지만, 해양수산관청에 즉시 보고할 사건의 목록은 없다.</p><small>관련 본문 · 선원법 46–51쪽</small></div></details></article>
+<article data-n="16" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>16</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>해원의 징계사유에 해당하지 않는 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>상급자의 직무상 명령에 따르지 아니한 때</span></button><button class="option" data-i="2"><span>②</span><span>선장의 허가 없이 선박을 떠난 때</span></button><button class="option" data-i="3"><span>③</span><span>선장의 허가 없이 흉기를 선박 안에 들여 온 때</span></button><button class="option" data-i="4"><span>④</span><span>중과실로 선박의 시설물을 파손한 때</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>시설물 파손에 관한 징계사유는 ‘고의’로 파손한 경우다. ④는 이를 ‘중과실’로 바꿨다.</p><small>선원법 51쪽</small></div></details></article>
+<article data-n="17" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>17</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>징계의 종류에 해당하는 않는 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>업무정지</span></button><button class="option" data-i="2"><span>②</span><span>훈계</span></button><button class="option" data-i="3"><span>③</span><span>상륙금지</span></button><button class="option" data-i="4"><span>④</span><span>하선</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>해원의 징계는 훈계·상륙금지·하선이다. 업무정지는 여기에 포함되지 않는다.</p><small>선원법 51쪽</small></div></details></article>
+<article data-n="18" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>18</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원근로계약에 관한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선박소유자는 선원근로계약을 체결함에 있어서 선원에 대하여 근로조건을 명시해야 한다.</span></button><button class="option" data-i="2"><span>②</span><span>선원은 선원근로계약에 명시된 근로조건이 사실과 다른 경우에는 선원근로계약을 해지할 수 있다.</span></button><button class="option" data-i="3"><span>③</span><span>선원법이 정한 기준에 미치지 못하는 근로조건을 정한 선원근로계약은 전면 무효로 한다.</span></button><button class="option" data-i="4"><span>④</span><span>선박소유자는 선원근로계약에 부수하여 저축금의 관리를 약정하는 계약을 체결하지 못한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>법정 기준에 미치지 못하는 부분만 무효이며 그 부분에는 선원법의 기준을 적용한다. 나머지 계약은 유효하다.</p><small>선원법 53–55쪽</small></div></details></article>
+<article data-n="19" data-law="선박직원법" data-status="out" data-a="0">
+ <div class="meta"><b>19</b> 선박직원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>해기품질평가의 실시방법은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>일반평가와 특별평가</span></div><div class="option" data-i="2"><span>②</span><span>보통평가와 특수평가</span></div><div class="option" data-i="3"><span>③</span><span>내부평가와 외부평가</span></div><div class="option" data-i="4"><span>④</span><span>기본평가와 임시평가</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>두 교재에서 해기품질평가의 실시방법이나 평가 유형을 확인할 수 없다.</p><small>두 교재에 해당 기준 없음</small></div></details></article>
+<article data-n="20" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>20</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선장의 직무조치에 관한 설명으로 옳지 못한 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선장은 휴식시간 등을 이용하여 선박 안에 있는 자에 대하여 소방훈련, 구명정훈련 그 밖에 비상시에 대비한 훈련을 실시해야 한다.</span></button><button class="option" data-i="2"><span>②</span><span>선장은 비상시에 조치해야 할 해원의 임무를 정한 비상배치표를 선박 안의 보기 쉬운 곳에 걸어두어야 한다.</span></button><button class="option" data-i="3"><span>③</span><span>무선전화의 설비를 갖춘 선박의 선장은 표류물 등 선박의 항행에 위험을 줄 염려가 있는 것과 마주친 경우에는 그 사실을 가까이 있는 선박의 선장에게 통보해야 한다.</span></button><button class="option" data-i="4"><span>④</span><span>여객선의 선장은 여객이 비상시에 대비할 수 있도록 피난요령 등을 선내의 보기 쉬운 곳에 걸어두어야 한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>선장은 비상훈련이 해원의 휴식시간에 지장을 주지 않도록 해야 한다. ①의 ‘휴식시간 등을 이용’이 잘못됐다.</p><small>선원법 48–49쪽</small></div></details></article>
+<article data-n="21" data-law="선원법" data-status="in" data-a="2">
+ <div class="meta"><b>21</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원근로계약의 해지에 관한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선박소유자는 정당한 사유 없이 선원근로계약을 해지하지 못한다.</span></button><button class="option" data-i="2"><span>②</span><span>선박소유자는 천재지변 기타 부득이한 사유로 인하여 사업을 계속할 수 없는 경우에는 선원이 직무상 부상 또는 질병의 요양을 위하여 직무에 종사하지 아니한 기간과 그 후 30일간 이내에도 직권으로 선원근로계약을 해지할 수 있다.</span></button><button class="option" data-i="3"><span>③</span><span>선원이 직무상 부상 또는 질병의 요양을 위하여 직무에 종사하지 아니한 기간과 그 후 30일간 이내라도 선박소유자는 일시보상금을 지급하고 선원근로계약을 해지할 수 있다.</span></button><button class="option" data-i="4"><span>④</span><span>산전·산후의 여자선원이 작업에 종사하지 아니한 기간과 그 후 30일간 이내에는 원칙적으로 선원근로계약을 해지하지 못한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ②</strong><p>천재지변 등으로 사업을 계속할 수 없어도 선원노동위원회의 인정이 필요하다. ②는 이 요건을 빠뜨렸다.</p><small>선원법 55–56쪽</small></div></details></article>
+<article data-n="22" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>22</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원근로계약이 선박의 항해 중에 종료하는 경우에는 그 선원근로계약은 언제까지 존속하는 것으로 보는가?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선원근로계약이 종료하는 순간에</span></button><button class="option" data-i="2"><span>②</span><span>선원근로계약 종료 후 첫 번째 항구에 입항한 순간까지</span></button><button class="option" data-i="3"><span>③</span><span>선박이 다음 항구에 입항하여 그 항구에서 부릴 화물을 모두 부릴 때까지</span></button><button class="option" data-i="4"><span>④</span><span>선박이 다음 항구에 입항하여 그 항구에서 탑승할 여객이 다 탑승할 때까지</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>다음 항구에서 부릴 화물을 모두 부리거나 내릴 여객이 다 내릴 때까지 존속한다. ④는 하선을 탑승으로 바꿨다.</p><small>선원법 56쪽</small></div></details></article>
+<article data-n="23" data-law="선원법" data-status="in" data-a="2">
+ <div class="meta"><b>23</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자가 선원에게 책임을 돌릴 사유가 없음에도 불구하고 선원근로계약을 해지한 경우에 지급해야 할 실업수당금액은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>통상임금 1월분에 상당하는 금액</span></button><button class="option" data-i="2"><span>②</span><span>통상임금 2월분에 상당하는 금액</span></button><button class="option" data-i="3"><span>③</span><span>통상임금 3월분에 상당하는 금액</span></button><button class="option" data-i="4"><span>④</span><span>통상임금 4월분에 상당하는 금액</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ②</strong><p>선원에게 책임이 없는데 선박소유자가 계약을 해지하면 퇴직금 외에 통상임금 2개월분을 실업수당으로 지급한다.</p><small>선원법 57쪽</small></div></details></article>
+<article data-n="24" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>24</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>송환비용에 포함되지 않는 것은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>송환 중의 교통비</span></div><div class="option" data-i="2"><span>②</span><span>선원의 부상에 따른 의료관리에 필요한 비용</span></div><div class="option" data-i="3"><span>③</span><span>숙박비</span></div><div class="option" data-i="4"><span>④</span><span>선원이 보유한 30킬로그램 이상의 화물에 대한 운송비용</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>송환비용의 부담과 청구 사유는 나오지만, 비용에 포함되는 항목과 화물 중량 기준은 없다.</p><small>관련 본문 · 선원법 57–58쪽</small></div></details></article>
+<article data-n="25" data-law="선원법" data-status="hold" data-a="3">
+ <div class="meta"><b>25</b> 선원법 <span class="pill hold">정답 유보</span><span class="result" aria-live="polite"></span></div>
+ <h2>선장의 직무에 관한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선장은 해원을 지휘·감독하며, 선박 안에 있는 자에 대하여 선장의 직무를 수행하기 위하여 필요한 명령을 할 수 있다.</span></button><button class="option" data-i="2"><span>②</span><span>선장은 선박이 항구를 출입할 때 또는 선박이 좁은 수로를 지나갈 때에는 선박의 조종을 직접 지휘해야 한다.</span></button><button class="option" data-i="3"><span>③</span><span>선장은 화물을 싣거나 여객이 타기 시작한 때부터 화물을 부리고 여객이 다 내릴 때까지 절대로 선박을 떠나서는 아니 된다.</span></button><button class="option" data-i="4"><span>④</span><span>선장은 항해의 준비가 끝난 때에는 지체 없이 출항해야 한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③ · 점수 집계 제외</strong><p>선장은 원칙적으로 화물을 모두 부리고 여객이 다 내릴 때까지 선박에 있어야 한다. 강의에서는 선장이 직무를 대신할 사람을 지정하고 선박을 떠날 수 있는 예외를 설명했다. 따라서 ③의 ‘절대로’가 틀렸다.</p><small>선원법 47쪽 · 재선의무의 원칙은 교재, 대리인 지정 예외는 강의 설명</small></div></details></article>
+<article data-n="26" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>26</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자가 송환비용을 부담해야 하는 경우는?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선원이 정당한 사유 없이 하선한 경우</span></button><button class="option" data-i="2"><span>②</span><span>선원이 하선징계를 받고 하선한 경우</span></button><button class="option" data-i="3"><span>③</span><span>단체협약·취업규칙 또는 선원근로계약으로 정하는 사유에 해당하는 경우</span></button><button class="option" data-i="4"><span>④</span><span>근로조건의 내용이 사실과 달라 하선한 경우</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>①~③은 선박소유자가 선원에게 송환비용을 청구할 수 있는 사유다. 명시된 근로조건이 사실과 달라 하선한 ④는 선원에게 책임이 없다.</p><small>선원법 54·58쪽</small></div></details></article>
+<article data-n="27" data-law="선원법" data-status="in" data-a="2">
+ <div class="meta"><b>27</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원법상의 내용 중 다음의 괄호 안에 해당하는 것은?</h2><blockquote>선박소유자는 선원의 사망 또는 퇴직의 경우에 그 지급사유가 발생한 때로부터 (    )일 이내에 임금·보상금 기타 일체의 금품을 지급하여야 한다.</blockquote><div class="choices"><button class="option" data-i="1"><span>①</span><span>10</span></button><button class="option" data-i="2"><span>②</span><span>14</span></button><button class="option" data-i="3"><span>③</span><span>20</span></button><button class="option" data-i="4"><span>④</span><span>30</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ②</strong><p>사망·퇴직 시 지급사유 발생일부터 14일 이내에 금품을 청산한다. 특별한 사정이 있으면 당사자 합의로 기일을 연장할 수 있다.</p><small>선원법 58쪽</small></div></details></article>
+<article data-n="28" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>28</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>비상배치표를 걸어두고 비상시에 대비한 선내훈련을 실시해야 하는 선박에 해당하지 않는 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>근해구역을 항해구역으로 하는 총톤수 500톤 이상의 선박</span></button><button class="option" data-i="2"><span>②</span><span>여객선</span></button><button class="option" data-i="3"><span>③</span><span>평수구역을 항해구역으로 하는 총톤수 500톤 이상의 선박</span></button><button class="option" data-i="4"><span>④</span><span>원양구역을 항해구역으로 하는 총톤수 500톤 이상의 선박</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>대상은 평수구역 밖을 항행구역으로 하는 총톤수 500톤 이상 선박과 여객선이다. 평수구역 선박은 톤수만으로 대상이 되지 않는다.</p><small>선원법 48–49쪽</small></div></details></article>
+<article data-n="29" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>29</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원수첩에 관한 설명으로 옳지 못한 것은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>선원수첩을 소지한 자는 재교부신청의 경우를 제외하고는 선원수첩의 교부신청을 할 수 없다.</span></div><div class="option" data-i="2"><span>②</span><span>미성년자가 선원수첩의 교부를 신청할 때에는 그 신청서에 법정대리인의 동의서를 첨부해야 한다.</span></div><div class="option" data-i="3"><span>③</span><span>선원수첩은 승선 중에는 항상 선원이 보관하고 있어야 한다.</span></div><div class="option" data-i="4"><span>④</span><span>해양수산부장관은 선원의 취업실태나 그 밖에 필요하다고 인정하는 경우에는 선원수첩의 검사를 실시할 수 있다.</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>선원수첩의 기능과 미성년자의 동의는 나오지만, 승선 중 보관 주체와 재교부·검사 기준은 없다.</p><small>관련 본문 · 선원법 59–60·72쪽</small></div></details></article>
+<article data-n="30" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>30</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자가 퇴직금제도를 마련해야 하는 경우는?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>계속근로연수 1년 이상인 선원이 퇴직하는 경우</span></button><button class="option" data-i="2"><span>②</span><span>계속근로연수 2년 이상인 선원이 퇴직하는 경우</span></button><button class="option" data-i="3"><span>③</span><span>계속근로연수 3년 이상인 선원이 퇴직하는 경우</span></button><button class="option" data-i="4"><span>④</span><span>계속근로연수 5년 이상인 선원이 퇴직하는 경우</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>퇴직금제도를 마련해야 하는 최소 계속근로기간은 1년이다. 원칙적으로 1년마다 승선평균임금 30일분을 지급한다.</p><small>선원법 64쪽</small></div></details></article>
+<article data-n="31" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>31</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자가 해지예고기간 없이 선원근로계약을 해지할 수 있는 경우가 아닌 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선박소유자는 천재지변 기타 부득이한 사유로 인하여 사업을 계속할 수 없는 경우로서 선원노동위원회의 인정을 받은 경우</span></button><button class="option" data-i="2"><span>②</span><span>선원이 하선징계를 받은 경우</span></button><button class="option" data-i="3"><span>③</span><span>선원이 정당한 사유 없이 하선한 경우</span></button><button class="option" data-i="4"><span>④</span><span>선원이 상륙금지의 징계를 받은 경우</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>해지예고의 예외는 위원회가 인정한 사업 계속 불능, 정당한 사유 없는 하선, 하선징계다. 상륙금지 징계는 제외된다.</p><small>선원법 56쪽</small></div></details></article>
+<article data-n="32" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>32</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원수첩은 교부받은 날로부터 몇 년 이내에 승선하지 아니하면 선원수첩의 효력이 상실하는가?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>1년</span></div><div class="option" data-i="2"><span>②</span><span>3년</span></div><div class="option" data-i="3"><span>③</span><span>4년</span></div><div class="option" data-i="4"><span>④</span><span>5년</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>선원수첩을 발급받고 승선하지 않았을 때 효력이 상실되는 기간은 없다. 60쪽의 10년은 선원신분증명서의 유효기간이다.</p><small>관련 본문 · 선원법 59–60쪽</small></div></details></article>
+<article data-n="33" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>33</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원법상 외국선박의 점검절차와 관련하여 기본점검 항목에 해당하지 않는 것은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>선박이 해사노동협약의 준수를 회피할 목적으로 선박소유자를 변경하였는지 여부</span></div><div class="option" data-i="2"><span>②</span><span>해사노동협약에 따른 해사노동적합증서와 해사노동적합선언서의 적절성과 유효성 확인</span></div><div class="option" data-i="3"><span>③</span><span>선원의 근로조건 및 생활기준이 해사노동협약의 기준에 맞는지 여부</span></div><div class="option" data-i="4"><span>④</span><span>선원의 불만신고가 있었는지 여부</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>근로감독과 해사노동 인증검사는 나오지만 외국선박의 기본점검 항목은 제시되지 않는다.</p><small>관련 본문 · 선원법 79–83쪽</small></div></details></article>
+<article data-n="34" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>34</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자의 선원근로계약 해지예고기간은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>15일 이상</span></button><button class="option" data-i="2"><span>②</span><span>20일 이상</span></button><button class="option" data-i="3"><span>③</span><span>30일 이상</span></button><button class="option" data-i="4"><span>④</span><span>45일 이상</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>선박소유자는 원칙적으로 30일 이상 예고기간을 두고 서면으로 알려야 한다.</p><small>선원법 56쪽</small></div></details></article>
+<article data-n="35" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>35</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원에 대한 임금지급에 관한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>임금은 매월 1회 이상 일정한 기일을 정하여 지급해야 한다.</span></button><button class="option" data-i="2"><span>②</span><span>임금을 일할계산하는 경우에는 30일을 1월로 본다.</span></button><button class="option" data-i="3"><span>③</span><span>임금은 단체협약에 특별한 규정이 있는 경우에도 통화로 직접 선원에게 그 전액을 지급해야 한다.</span></button><button class="option" data-i="4"><span>④</span><span>선박소유자는 승무 중인 선원의 청구가 있는 경우에는 선장으로 하여금 임금의 일부를 상륙하는 기항지에서 통용되는 통화로 직접 선원에게 지급하게 해야 한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>단체협약에 특별한 규정이 있으면 지정한 가족 등에게 지급하거나 예금하는 방식도 가능하다. ③은 직접 지급의 예외를 무시했다.</p><small>선원법 62–63쪽</small></div></details></article>
+<article data-n="36" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>36</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>승무 중인 선원이 부상 또는 질병으로 직무에 종사하지 못한 경우에 승무하고 있는 기간 동안 임금을 지급하지 않아도 되는 경우를 가장 정확하게 설명한 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>그 부상 또는 질병이 선원의 고의로 인한 것인 경우</span></button><button class="option" data-i="2"><span>②</span><span>그 부상 또는 질병이 선원의 고의 또는 중대한 과실로 인한 것인 경우</span></button><button class="option" data-i="3"><span>③</span><span>그 부상 또는 질병이 선원의 고의로 인한 것인 경우에 선박소유자가 선원노동위원회의 인정을 받은 경우</span></button><button class="option" data-i="4"><span>④</span><span>그 부상 또는 질병이 선원의 고의 또는 중대한 과실로 인한 것인 경우에 선박소유자가 선원노동위원회의 인정을 받은 경우</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>부상·질병이 선원의 고의로 발생했다고 선원노동위원회가 인정해야 한다. 중대한 과실까지 포함한 ④는 범위를 넓혔다.</p><small>선원법 63쪽</small></div></details></article>
+<article data-n="37" data-law="선원법" data-status="in" data-a="2">
+ <div class="meta"><b>37</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원이 사망한 경우에 유족에게 지급하는 장제비금액은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>승선평균임금의 100일분에 상당하는 금액</span></button><button class="option" data-i="2"><span>②</span><span>승선평균임금의 120일분에 상당하는 금액</span></button><button class="option" data-i="3"><span>③</span><span>승선평균임금의 150일분에 상당하는 금액</span></button><button class="option" data-i="4"><span>④</span><span>승선평균임금의 180일분에 상당하는 금액</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ②</strong><p>장제비는 승선평균임금 120일분이다. 유족이 없으면 실제로 장제를 행한 사람에게 지급한다.</p><small>선원법 76쪽</small></div></details></article>
+<article data-n="38" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>38</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>계속근로기간이 6월 이상 1년 미만인 선원으로서 선원근로계약의 기간이 만료되거나 선원의 책임 없는 사유로 선원근로계약이 해지되어 퇴직하는 선원에게 지급해야 하는 퇴직금액은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>승선평균임금의 10일분에 상당하는 금액</span></button><button class="option" data-i="2"><span>②</span><span>승선평균임금의 15일분에 상당하는 금액</span></button><button class="option" data-i="3"><span>③</span><span>승선평균임금의 20일분에 상당하는 금액</span></button><button class="option" data-i="4"><span>④</span><span>승선평균임금의 30일분에 상당하는 금액</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>6개월 이상 1년 미만 근로 후 계약 만료 또는 선원에게 책임 없는 해지로 퇴직하면 승선평균임금 20일분을 지급한다.</p><small>선원법 64쪽</small></div></details></article>
+<article data-n="39" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>39</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원의 최저임금액은 누가 결정하는가?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>고용노동부장관</span></div><div class="option" data-i="2"><span>②</span><span>해양수산부장관</span></div><div class="option" data-i="3"><span>③</span><span>지방해양수산청장</span></div><div class="option" data-i="4"><span>④</span><span>최저임금심의회</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>최저임금액은 상병보상의 하한으로 언급되지만, 이를 결정하는 주체는 제시되지 않는다.</p><small>관련 본문 · 선원법 62–64·75쪽</small></div></details></article>
+<article data-n="40" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>40</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원의 근로시간에 관한 설명으로 옳은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>근로시간은 1일에 8시간, 1주간에 44시간으로 한다.</span></button><button class="option" data-i="2"><span>②</span><span>당사자간의 합의에 의하여 1주간에 12시간을 한도로 근로시간을 연장할 수 있다.</span></button><button class="option" data-i="3"><span>③</span><span>선박소유자는 해원에게 1일에 10시간 이상의 휴식시간과 1주간에 77시간 이상의 휴식시간을 주어야 한다.</span></button><button class="option" data-i="4"><span>④</span><span>선박소유자는 선박이 정박 중인 때에는 해원에게 2주간에 1일 이상의 휴일을 주어야 한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>휴식은 임의의 24시간에 10시간 이상, 임의의 1주에 77시간 이상이다. 기본 근로는 주 40시간, 합의 연장은 주 16시간 한도이며 정박 중 휴일은 주 1일 이상이다.</p><small>선원법 65–66쪽</small></div></details></article>
+<article data-n="41" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>41</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원명부에 관한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선원명부 작성자는 선장이다.</span></button><button class="option" data-i="2"><span>②</span><span>선원명부는 선박별로 작성한다.</span></button><button class="option" data-i="3"><span>③</span><span>선원명부는 선박과 육상사무소에 비치한다.</span></button><button class="option" data-i="4"><span>④</span><span>선원의 승하선교대가 있을 때마다 선박에 비치한 선원명부에 그 사실과 승선선원의 성명을 기재해야 한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>선원명부는 선박소유자가 선박별로 작성한다. 선장이 대신할 수 있는 일은 소유자가 적을 수 없는 승하선 교대 사항의 기재다.</p><small>선원법 59쪽 · 스캔본 대조</small></div></details></article>
+<article data-n="42" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>42</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>시간외근로수당의 액수는?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>통상임금의 100%에 상당하는 금액</span></button><button class="option" data-i="2"><span>②</span><span>통상임금의 125%에 상당하는 금액</span></button><button class="option" data-i="3"><span>③</span><span>통상임금의 150%에 상당하는 금액</span></button><button class="option" data-i="4"><span>④</span><span>통상임금의 200%에 상당하는 금액</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>시간외근로수당의 하한은 통상임금의 150%다. 교재의 정확한 표현은 ‘150% 이상’이다.</p><small>선원법 66쪽</small></div></details></article>
+<article data-n="43" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>43</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자가 자격요건을 갖춘 선원을 갑판부 또는 기관부의 항해당직부원으로 승무시켜야 하는 선박은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>총톤수 250톤 이상 또는 주기관 추진력 500킬로와트 이상의 선박</span></div><div class="option" data-i="2"><span>②</span><span>총톤수 500톤 이상 또는 주기관 추진력 750킬로와트 이상의 선박</span></div><div class="option" data-i="3"><span>③</span><span>총톤수 250톤 이상 또는 주기관 추진력 750킬로와트 이상의 선박</span></div><div class="option" data-i="4"><span>④</span><span>총톤수 500톤 이상 또는 주기관 추진력 1,000킬로와트 이상의 선박</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>승무정원과 당직부원교육은 나오지만 항해당직부원 배치의 총톤수·주기관 추진력 기준은 없다.</p><small>관련 본문 · 선원법 67·78쪽</small></div></details></article>
+<article data-n="44" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>44</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>“여객 정원이 1,000명 초과 1,500명 이하인 경우”에는 여객선안전관리선원을 몇 명 승무시켜야 하는가?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>1명 이상</span></div><div class="option" data-i="2"><span>②</span><span>2명 이상</span></div><div class="option" data-i="3"><span>③</span><span>3명 이상</span></div><div class="option" data-i="4"><span>④</span><span>4명 이상</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>여객선 선장의 적성심사 기준은 나오지만 여객 정원별 안전관리선원 배치 인원은 없다.</p><small>관련 본문 · 선원법 67쪽</small></div></details></article>
+<article data-n="45" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>45</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자가 확보해야 하는 예비원의 수와 예비원에게 지급해야 하는 임금액은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>총승선 선원수의 10% 이상-통상임금 50%</span></button><button class="option" data-i="2"><span>②</span><span>총승선 선원수의 20% 이상-통상임금 50%</span></button><button class="option" data-i="3"><span>③</span><span>총승선 선원수의 20% 이상-통상임금 70%</span></button><button class="option" data-i="4"><span>④</span><span>총승선 선원수의 10% 이상-통상임금 70%</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>총 승선 선원 수의 10% 이상을 예비원으로 확보한다. 유급휴가자 등 별도 기준 대상자를 제외한 예비원에게 통상임금의 70%를 지급한다.</p><small>선원법 67쪽</small></div></details></article>
+<article data-n="46" data-law="선원법" data-status="in" data-a="1">
+ <div class="meta"><b>46</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>근로시간 및 승무정원에 관한 규정을 적용하는 선박은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>연해구역을 그 항해구역으로 하는 선박</span></button><button class="option" data-i="2"><span>②</span><span>범선으로서 항해선이 아닌 것</span></button><button class="option" data-i="3"><span>③</span><span>어획물 운반선을 제외한 어선</span></button><button class="option" data-i="4"><span>④</span><span>총톤수 500톤 미만의 선박으로서 항해선이 아닌 것</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ①</strong><p>교재의 적용 제외 목록에는 ②~④와 평수구역 선박이 있다. ①은 연해구역이다.</p><small>선원법 67쪽 · 스캔본 대조</small></div></details></article>
+<article data-n="47" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>47</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>유급휴가에 관한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선박소유자는 선원이 8개월간 계속하여 승무한 경우에는 유급휴가를 주어야 한다.</span></button><button class="option" data-i="2"><span>②</span><span>유급휴가의 일수는 계속하여 승무한 기간 1개월에 대하여 6일로 한다.</span></button><button class="option" data-i="3"><span>③</span><span>연해구역을 항해구역으로 하는 선박 또는 15일 이내에 기간마다 국내 항에 기항하는 선박에 승무하는 선원의 유급휴가 일수는 계속하여 승무한 기간 1개월에 대하여 5일로 한다.</span></button><button class="option" data-i="4"><span>④</span><span>선박소유자는 유급휴가 중인 선원에게 승선평균임금을 유급휴가급으로 지급해야 한다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>유급휴가 중 지급하는 유급휴가급의 기준은 통상임금이다. ④는 승선평균임금으로 바꿨다.</p><small>선원법 68–69쪽</small></div></details></article>
+<article data-n="48" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>48</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원수첩에 승선선박 또는 승선구역을 한정하거나 유효기간을 정하여 교부해야 할 사람에 해당하지 않는 사람은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>국외출입의 제한이 있는 사람</span></div><div class="option" data-i="2"><span>②</span><span>신원이 분명하지 아니한 사람</span></div><div class="option" data-i="3"><span>③</span><span>어선에 승무하고자 하는 사람</span></div><div class="option" data-i="4"><span>④</span><span>외국영토에 기항하지 아니하는 선박에 승무하고자 하는 사람</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>선원수첩에 승선선박·승선구역·유효기간을 제한하여 교부하는 대상자는 제시되지 않는다.</p><small>관련 본문 · 선원법 59쪽</small></div></details></article>
+<article data-n="49" data-law="선원법" data-status="hold" data-a="1">
+ <div class="meta"><b>49</b> 선원법 <span class="pill hold">정답 유보</span><span class="result" aria-live="polite"></span></div>
+ <h2>선내급식에 관한 설명으로 옳지 않은 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선박소유자는 3인의 위원으로 구성된 급식위원회를 두어야 한다.</span></button><button class="option" data-i="2"><span>②</span><span>선내급식을 함에 있어서 승무 중인 선원의 다양한 문화와 종교적 배경을 고려해야 한다.</span></button><button class="option" data-i="3"><span>③</span><span>선박소유자는 선내급식비를 선장에게 지급해야 한다.</span></button><button class="option" data-i="4"><span>④</span><span>해양수산부장관은 선내급식비의 최저기준액을 정할 수 있다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ① · 점수 집계 제외</strong>
+<p><b>① 틀림.</b> 이 문항의 풀이 기준은 급식위원 5인이다. 보기에서는 3인으로 바꿨다. 위원 수는 교재에 나오지 않는다.</p>
+<p><b>② 맞음.</b> 선내급식에서는 선원의 다양한 문화와 종교적 배경을 고려해야 한다(69쪽).</p>
+<p><b>③ 맞는 것으로 간주.</b> 교재의 정확한 표현은 장관의 승인을 받아 식료품 공급 대신 선장에게 급식비를 ‘지급할 수 있다’이다(70쪽). 보기의 ‘지급해야 한다’와는 차이가 있다.</p>
+<p><b>④ 맞는 것으로 간주.</b> 장관이 선내급식비의 최저기준액을 정할 수 있다는 내용은 교재에 없다.</p>
+<small>선원법 69~70쪽 · 교재만으로 단일 정답을 확정하기 어려워 ‘정답 유보’로 분류</small></div></details></article>
+<article data-n="50" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>50</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박조리사의 자격요건을 갖추지 않은 자는?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>2006년 해사노동협약에 따라 외국정부로부터 선박에서의 조리와 급식에 관한 자격을 취득한 자</span></div><div class="option" data-i="2"><span>②</span><span>선박조리사교육을 이수하고 해양수산부장관이 실시하는 선박조리사 자격시험에 합격한 자</span></div><div class="option" data-i="3"><span>③</span><span>선박에서 4년 이상 조리업무에 종사한 경력이 있고, 선박조리사교육을 이수한 자</span></div><div class="option" data-i="4"><span>④</span><span>국가기술자격법에 따른 조리기능사 이상의 자격증을 취득하고, 선박에서 3년 이상 조리업무에 종사한 경력이 있는 자로서 선박조리사교육을 이수한 자</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>자격 있는 선박조리사의 승무와 교육 명칭만 제시한다. 자격 취득 경로별 경력 연수는 없다.</p><small>관련 본문 · 선원법 70·78쪽</small></div></details></article>
+<article data-n="51" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>51</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>의료관리자에 대한 설명으로 옳지 못한 것은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>18세 미만인 자는 의료관리자가 될 수 없다.</span></div><div class="option" data-i="2"><span>②</span><span>의료관리자는 반드시 의료관리자자격증을 가진 선원 중에서 선임해야 한다.</span></div><div class="option" data-i="3"><span>③</span><span>원양구역을 항해구역으로 하는 총톤수 5,000톤 이상의 선박에는 의료관리자를 두어야 한다.</span></div><div class="option" data-i="4"><span>④</span><span>원양구역을 항해구역으로 하는 총톤수 300톤 이상의 어선에는 의료관리자를 두어야 한다.</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>표에서 ③ 원양 선박 5천 톤 이상과 ④ 원양 어선 300톤 이상은 확인된다. ①의 연령과 ②의 자격증·선임 예외를 판단할 기준은 없다.</p><small>관련 본문 · 선원법 71쪽 · 스캔본 대조</small></div></details></article>
+<article data-n="52" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>52</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>소년선원에 대한 설명으로 옳지 못한 것은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>선박소유자는 16세 미만인 자를 선원으로 사용하지 못한다.</span></button><button class="option" data-i="2"><span>②</span><span>선박소유자는 18세 미만의 선원을 해양수산부령이 정하는 위험한 선내작업과 위생상 유해한 작업에 종사시켜서는 아니 된다.</span></button><button class="option" data-i="3"><span>③</span><span>미성년자가 선원이 되고자 하는 경우에는 법정대리인이 미성년자의 동의를 얻어 선원근로계약을 체결해야 한다.</span></button><button class="option" data-i="4"><span>④</span><span>법정대리인의 동의를 얻은 미성년자는 선원근로계약에 관하여 성년자와 동일한 능력을 가진다.</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>미성년자가 법정대리인의 동의를 받아 직접 계약한다. ③은 계약을 체결하는 사람과 동의하는 사람을 뒤바꿨다.</p><small>선원법 72쪽</small></div></details></article>
+<article data-n="53" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>53</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>재해보상금은 확정된 날로부터 며칠 이내에 지급되어야 하는가?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>10일 이내</span></div><div class="option" data-i="2"><span>②</span><span>20일 이내</span></div><div class="option" data-i="3"><span>③</span><span>30일 이내</span></div><div class="option" data-i="4"><span>④</span><span>40일 이내</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>재해보상의 종류와 금액은 나오지만 보상금 확정일부터 계산하는 지급기한은 없다.</p><small>관련 본문 · 선원법 73–76쪽</small></div></details></article>
+<article data-n="54" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>54</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원노동위원회는 심사 또는 중재의 청구가 있는 때에는 언제까지 심사 또는 중재를 해야 하는가?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>1월 이내에</span></div><div class="option" data-i="2"><span>②</span><span>2월 이내에</span></div><div class="option" data-i="3"><span>③</span><span>3월 이내에</span></div><div class="option" data-i="4"><span>④</span><span>4월 이내에</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>선원노동위원회의 인정·구제 절차는 나오지만 심사·중재 청구 후 처리기한은 없다.</p><small>관련 본문 · 선원법 55–56·73–76쪽</small></div></details></article>
+<article data-n="55" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>55</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선박소유자에게 고용되어 있지 않은 선원의 교육훈련비용은 선원법상 누가 부담하는가?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>해양수산부장관</span></button><button class="option" data-i="2"><span>②</span><span>선박소유자</span></button><button class="option" data-i="3"><span>③</span><span>한국선원복지고용센터</span></button><button class="option" data-i="4"><span>④</span><span>선원 본인</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>고용된 선원의 교육훈련 경비는 선박소유자가 부담한다. 고용되어 있지 않으면 피교육자 본인이 부담한다.</p><small>선원법 78쪽 · 스캔본 대조</small></div></details></article>
+<article data-n="56" data-law="선원법" data-status="out" data-a="0">
+ <div class="meta"><b>56</b> 선원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>기초안전교육을 이수하고 최초로 유조선이나 케미컬 탱커에서 항해사, 기관사, 운항사로 승무하려는 사람이 받는 교육은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>탱커기초교육</span></div><div class="option" data-i="2"><span>②</span><span>해양오염방지교육</span></div><div class="option" data-i="3"><span>③</span><span>유조선직무교육</span></div><div class="option" data-i="4"><span>④</span><span>케미컬탱커직무교육</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>탱커기초교육은 교육 명칭 목록에만 나온다. 과정별 대상자는 별표로 넘겨 최초 승무자의 교육 요건을 확인할 수 없다.</p><small>관련 본문 · 선원법 78쪽</small></div></details></article>
+<article data-n="57" data-law="선원법" data-status="in" data-a="3">
+ <div class="meta"><b>57</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>선원법상의 내용 중 다음의 괄호 안에 해당하는 것은?</h2><blockquote>해양수산부장관은 선원의 근로기준 및 생활기준이 선원법이나 관계 법령에서 정하는 기준에 맞는지를 확인하기 위하여 (    )년 마다 선박과 그 밖의 사업장에 대하여 검사를 하여야 한다.</blockquote><div class="choices"><button class="option" data-i="1"><span>①</span><span>1</span></button><button class="option" data-i="2"><span>②</span><span>2</span></button><button class="option" data-i="3"><span>③</span><span>3</span></button><button class="option" data-i="4"><span>④</span><span>5</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>근로기준과 생활기준을 확인하는 선박·사업장 검사의 원칙적 주기는 3년이다.</p><small>선원법 79쪽</small></div></details></article>
+<article data-n="58" data-law="선원법" data-status="in" data-a="4">
+ <div class="meta"><b>58</b> 선원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>해사노동적합증서 발급과 관련하여 선박거주설비의 주요 개조나 선박에서 노동분쟁이 발생한 경우에 받는 인증심사는?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>갱신인증심사</span></button><button class="option" data-i="2"><span>②</span><span>중간인증심사</span></button><button class="option" data-i="3"><span>③</span><span>임시인증심사</span></button><button class="option" data-i="4"><span>④</span><span>특별인증심사</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ④</strong><p>거주설비의 주요 개조나 선내 노동분쟁은 특별인증검사 사유다. 족보에서는 ‘특별인증심사’라고 표현했다.</p><small>선원법 83쪽</small></div></details></article>
+<article data-n="59" data-law="선박직원법" data-status="in" data-a="3">
+ <div class="meta"><b>59</b> 선박직원법 <span class="pill in">시험범위</span><span class="result" aria-live="polite"></span></div>
+ <h2>해양수산부장관이 해기사의 자질 및 기술의 향상을 위하여 필요하다고 인정할 때 받는 교육은?</h2><div class="choices"><button class="option" data-i="1"><span>①</span><span>면허취득교육</span></button><button class="option" data-i="2"><span>②</span><span>면허갱신교육</span></button><button class="option" data-i="3"><span>③</span><span>보수교육</span></button><button class="option" data-i="4"><span>④</span><span>필기시험면제교육</span></button></div>
+ <details><summary>정답과 해설</summary><div class="exp"><strong>정답 ③</strong><p>해기사의 자질과 기술 향상을 위해 장관이 필요하다고 인정할 때 받는 교육은 보수교육이다.</p><small>선박직원법 113쪽</small></div></details></article>
+<article data-n="60" data-law="선박직원법" data-status="out" data-a="0">
+ <div class="meta"><b>60</b> 선박직원법 <span class="pill out">시험범위 아님</span><span class="result" aria-live="polite"></span></div>
+ <h2>해기사시험의 합격기준으로 옳지 않은 것은?</h2><div class="choices"><div class="option" data-i="1"><span>①</span><span>필기시험은 1과목 100점 만점으로 한다.</span></div><div class="option" data-i="2"><span>②</span><span>필기시험은 매 과목 40점(항해사의 법규과목은 60점) 이상 득점해야 한다.</span></div><div class="option" data-i="3"><span>③</span><span>필기시험은 전 과목 평균 60점 이상 득점해야 한다.</span></div><div class="option" data-i="4"><span>④</span><span>면접시험은 위원마다 100점 만점으로 하여 평균 50점 이상 득점해야 한다.</span></div></div>
+ <details><summary>범위 제외 이유</summary><div class="exp"><strong>시험범위 아님</strong><p>시험의 구분·방법·과목은 나오지만 필기 과락 점수와 면접 합격 평균 점수는 제시되지 않는다.</p><small>관련 본문 · 선박직원법 104–107쪽</small></div></details></article>
+<nav aria-label="하단 페이지"></nav></main>
+<script>
+const cards=[...document.querySelectorAll('article')], filters=[...document.querySelectorAll('[data-filter]')];
+const get=id=>document.getElementById(id), key='maritime-final-2022-2-book-v1';
+let answers={},page=1,filter='all',visible=[];
+try{answers=JSON.parse(localStorage.getItem(key))||{}}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(answers))}catch{}}
+function score(){
+ const done=cards.filter(c=>c.dataset.status==='in'&&answers[c.dataset.n]);
+ get('score').textContent='시험범위 풀이 '+done.length+' / 41 · 정답 '+done.filter(c=>answers[c.dataset.n]===c.dataset.a).length;
+}
+function sync(c){
+ const {n,a}=c.dataset, picked=answers[n],open=c.querySelector('details').open;
+ c.querySelector('.result').textContent=picked?(picked===a?'정답':'오답'):'';
+ for(const btn of c.querySelectorAll('button')){
+  const i=btn.dataset.i;
+  btn.setAttribute('aria-pressed',i===picked);
+  btn.classList.toggle('picked',i===picked);
+  btn.classList.toggle('right',i===a&&(open||picked===a));
+  btn.classList.toggle('wrong',i===picked&&i!==a);
+ }
+}
+function revealLabel(){
+ get('reveal').disabled=!visible.length;
+ get('reveal').textContent='현재 페이지 해설 '+(visible.length&&visible.every(c=>c.querySelector('details').open)?'닫기':'열기');
+}
+for(const c of cards){
+ const d=c.querySelector('details');
+ d.ontoggle=()=>{sync(c);revealLabel()};
+ for(const btn of c.querySelectorAll('button'))btn.onclick=()=>{
+  answers[c.dataset.n]=btn.dataset.i;save();d.open=true;sync(c);score();
+ };
+ sync(c);
+}
+function render(num=1){
+ page=num;
+ const query=get('search').value.trim().replace(/^(\d+)번$/,'$1');
+ const list=cards.filter(c=>(filter==='all'||filter===c.dataset.status)&&(!get('law').value||get('law').value===c.dataset.law)&&(/^\d+$/.test(query)?+query===+c.dataset.n:c.textContent.includes(query)));
+ const total=Math.ceil(list.length/10);
+ visible=list.slice((page-1)*10,page*10);
+ cards.forEach(c=>c.hidden=!visible.includes(c));
+ filters.forEach(b=>{const active=b.dataset.filter===filter;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active)});
+ get('count').textContent=total?list.length+'문항 · '+page+' / '+total+'페이지':'조건에 맞는 문항이 없습니다.';
+ for(const nav of document.querySelectorAll('nav')){
+  nav.replaceChildren();nav.hidden=total<=1;
+  for(let i=1;i<=total;i++){
+   const b=document.createElement('button');b.textContent=i;
+   if(i===page){b.className='active';b.setAttribute('aria-current','page')}
+   b.onclick=()=>{render(i);window.scrollTo(0,0)};nav.append(b);
+  }
+ }
+ revealLabel();score();
+}
+filters.forEach(b=>b.onclick=()=>{filter=b.dataset.filter;render()});
+get('law').onchange=get('search').oninput=()=>render();
+get('reveal').onclick=()=>{
+ const open=visible.some(c=>!c.querySelector('details').open);
+ visible.forEach(c=>c.querySelector('details').open=open);revealLabel();
+};
+get('reset').onclick=()=>{
+ if(Object.keys(answers).length&&!confirm('전체 문항의 풀이 기록을 지울까요?'))return;
+ answers={};save();cards.forEach(c=>{c.querySelector('details').open=false;sync(c)});render();
+};
+render();
+</script></body></html>
